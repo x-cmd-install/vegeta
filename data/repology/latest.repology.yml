@@ -1,3 +1,26 @@
+- repo: nix_stable_24_11
+  srcname: vegeta
+  visiblename: vegeta
+  version: 12.12.0
+  origversion: null
+  status: outdated
+  summary: Versatile HTTP load testing tool
+  maintainers:
+    - marek.mahut@gmail.com
+  licenses:
+    - MIT
+- repo: openbsd
+  srcname: benchmarks/vegeta
+  binname: vegeta
+  visiblename: benchmarks/vegeta
+  version: 12.13.0
+  origversion: null
+  status: newest
+  summary: HTTP load testing tool and library
+  maintainers:
+    - ports@openbsd.org
+  categories:
+    - benchmarks
 - repo: arch
   subrepo: extra
   srcname: vegeta
@@ -14,7 +37,7 @@
   binname: vegeta
   visiblename: benchmarks/vegeta
   version: 12.12.0
-  origversion: 12.12.0_11
+  origversion: 12.12.0_12
   status: outdated
   summary: HTTP load testing tool and library
   maintainers:
@@ -42,6 +65,22 @@
     - MIT
   categories:
     - app-benchmarks
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: vegeta
+  binnames:
+    - vegeta
+    - vegeta-debuginfo
+    - vegeta-debugsource
+  visiblename: vegeta
+  version: 12.13.0
+  origversion: 12.13.0-1.7
+  status: newest
+  summary: HTTP load testing tool and library
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: liguros_stable
   srcname: app-benchmarks/vegeta
   visiblename: app-benchmarks/vegeta
@@ -143,17 +182,6 @@
     - marek.mahut@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_24_11
-  srcname: vegeta
-  visiblename: vegeta
-  version: 12.12.0
-  origversion: null
-  status: outdated
-  summary: Versatile HTTP load testing tool
-  maintainers:
-    - marek.mahut@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_25_05
   srcname: vegeta
   visiblename: vegeta
@@ -209,34 +237,6 @@
     - marek.mahut@gmail.com
   licenses:
     - MIT
-- repo: openbsd
-  srcname: benchmarks/vegeta
-  binname: vegeta
-  visiblename: benchmarks/vegeta
-  version: 12.13.0
-  origversion: null
-  status: newest
-  summary: HTTP load testing tool and library
-  maintainers:
-    - ports@openbsd.org
-  categories:
-    - benchmarks
-- repo: opensuse_tumbleweed
-  subrepo: src-oss
-  srcname: vegeta
-  binnames:
-    - vegeta
-    - vegeta-debuginfo
-    - vegeta-debugsource
-  visiblename: vegeta
-  version: 12.13.0
-  origversion: 12.13.0-1.7
-  status: newest
-  summary: HTTP load testing tool and library
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: scoop
   subrepo: main
   binname: vegeta
