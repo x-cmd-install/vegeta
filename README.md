@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 25,271 · **Forks**: 1,430 · **Open issues**: 449 · **Contributors**: 70
+- **Stars**: 25,271 · **Forks**: 1,429 · **Open issues**: 449 · **Contributors**: 70
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-17 | 0 | 1 | 3 | 1 | 1 | 3 |
-| 90d | 2026-09-17 | 0 | 1 | 5 | 1 | 2 | 3 |
-| last180d | 2026-06-19 | 0 | 1 | 7 | 1 | 2 | 3 |
-| 360d | 2025-12-21 | 0 | 1 | 14 | 1 | 10 | 4 |
-| last720d | 2024-12-26 | 1 | 1 | 22 | 1 | 20 | 7 |
+| 30d | 2026-11-17 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-18 | 0 | 1 | 3 | 1 | 1 | 3 |
+| 90d | 2026-09-18 | 0 | 1 | 5 | 1 | 2 | 3 |
+| last180d | 2026-06-20 | 0 | 1 | 7 | 1 | 2 | 3 |
+| 360d | 2025-12-22 | 0 | 1 | 14 | 1 | 10 | 4 |
+| last720d | 2024-12-27 | 1 | 1 | 21 | 1 | 20 | 7 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for vegeta lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:14:27Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T10:09:11Z._
