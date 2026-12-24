@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 25,273 · **Forks**: 1,429 · **Open issues**: 449 · **Contributors**: 70
+- **Stars**: 25,274 · **Forks**: 1,429 · **Open issues**: 449 · **Contributors**: 70
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 5 | 0 | 1 | 0 |
-| last60d | 2026-10-24 | 0 | 1 | 6 | 1 | 1 | 3 |
-| 90d | 2026-09-24 | 0 | 1 | 7 | 1 | 2 | 3 |
-| last180d | 2026-06-26 | 0 | 1 | 10 | 1 | 2 | 3 |
-| 360d | 2025-12-28 | 0 | 1 | 16 | 1 | 10 | 4 |
-| last720d | 2025-01-02 | 1 | 1 | 23 | 1 | 19 | 7 |
+| 30d | 2026-11-24 | 0 | 0 | 5 | 0 | 1 | 0 |
+| last60d | 2026-10-25 | 0 | 1 | 6 | 1 | 1 | 3 |
+| 90d | 2026-09-25 | 0 | 1 | 7 | 1 | 2 | 3 |
+| last180d | 2026-06-27 | 0 | 1 | 10 | 1 | 2 | 3 |
+| 360d | 2025-12-29 | 0 | 1 | 16 | 1 | 10 | 4 |
+| last720d | 2025-01-03 | 1 | 1 | 23 | 1 | 19 | 7 |
 
 ## Release assets
 
@@ -87,18 +87,6 @@ Lowest-scoring checks:
 | [vegeta_12.13.0_windows_amd64.zip](https://github.com/tsenart/vegeta/releases/download/v12.13.0/vegeta_12.13.0_windows_amd64.zip) | 4.3 MiB | `native/win/x64` |
 | [vegeta_12.13.0_windows_arm64.zip](https://github.com/tsenart/vegeta/releases/download/v12.13.0/vegeta_12.13.0_windows_arm64.zip) | 3.9 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **23** distros on [repology.org](https://repology.org/project/vegeta). **15** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `12.13.0` | ✅ latest |
-| Homebrew | `12.13.0` | ✅ latest |
-| Nix unstable | `12.13.0` | ✅ latest |
-| Void | `12.13.0` | ✅ latest |
-| openSUSE Tumbleweed | `12.13.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for vegeta lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `vegeta` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -108,4 +96,4 @@ Install metadata for vegeta lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:40:48Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:47:16Z._
