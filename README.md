@@ -24,16 +24,6 @@ Total: **21,438** lines of code across **52** files in the top 5 languages.
 | JavaScript | 39 | 5 | 9 | 2 |
 | Python | 39 | 9 | 18 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **3.9 / 10**
-
-Lowest-scoring checks:
-
-- **Maintained** (2/10) — 3 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 2
-- **Code-Review** (0/10) — Found 0/19 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## Source
 
 - **Upstream**: <https://github.com/tsenart/vegeta>
@@ -48,7 +38,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 25,274 · **Forks**: 1,429 · **Open issues**: 449 · **Contributors**: 70
+- **Stars**: 25,274 · **Forks**: 1,430 · **Open issues**: 449 · **Contributors**: 70
 
 ## Totals (cumulative)
 
@@ -58,12 +48,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 5 | 0 | 1 | 0 |
-| last60d | 2026-10-25 | 0 | 1 | 6 | 1 | 1 | 3 |
-| 90d | 2026-09-25 | 0 | 1 | 7 | 1 | 2 | 3 |
-| last180d | 2026-06-27 | 0 | 1 | 10 | 1 | 2 | 3 |
-| 360d | 2025-12-29 | 0 | 1 | 16 | 1 | 10 | 4 |
-| last720d | 2025-01-03 | 1 | 1 | 23 | 1 | 19 | 7 |
+| 30d | 2026-11-25 | 0 | 0 | 5 | 0 | 1 | 0 |
+| last60d | 2026-10-26 | 0 | 1 | 6 | 1 | 1 | 3 |
+| 90d | 2026-09-26 | 0 | 1 | 7 | 1 | 2 | 3 |
+| last180d | 2026-06-28 | 0 | 1 | 10 | 1 | 2 | 3 |
+| 360d | 2025-12-30 | 0 | 1 | 16 | 1 | 10 | 4 |
+| last720d | 2025-01-04 | 1 | 1 | 23 | 1 | 19 | 7 |
 
 ## Release assets
 
@@ -96,4 +86,4 @@ Install metadata for vegeta lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:47:16Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:54:33Z._

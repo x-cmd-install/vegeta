@@ -24,16 +24,6 @@ x install vegeta
 | JavaScript | 39 | 5 | 9 | 2 |
 | Python | 39 | 9 | 18 | 1 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **3.9 / 10**
-
-评分最低的几项:
-
-- **Maintained** (2/10) — 3 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 2
-- **Code-Review** (0/10) — Found 0/19 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/tsenart/vegeta>
@@ -48,7 +38,7 @@ x install vegeta
 
 ## 流行度
 
-- **Star**: 25,274 · **Fork**: 1,429 · **开放 issue**: 449 · **贡献者**: 70
+- **Star**: 25,274 · **Fork**: 1,430 · **开放 issue**: 449 · **贡献者**: 70
 
 ## 累计统计
 
@@ -58,12 +48,12 @@ x install vegeta
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 5 | 0 | 1 | 0 |
-| last60d | 2026-10-25 | 0 | 1 | 6 | 1 | 1 | 3 |
-| 90d | 2026-09-25 | 0 | 1 | 7 | 1 | 2 | 3 |
-| last180d | 2026-06-27 | 0 | 1 | 10 | 1 | 2 | 3 |
-| 360d | 2025-12-29 | 0 | 1 | 16 | 1 | 10 | 4 |
-| last720d | 2025-01-03 | 1 | 1 | 23 | 1 | 19 | 7 |
+| 30d | 2026-11-25 | 0 | 0 | 5 | 0 | 1 | 0 |
+| last60d | 2026-10-26 | 0 | 1 | 6 | 1 | 1 | 3 |
+| 90d | 2026-09-26 | 0 | 1 | 7 | 1 | 2 | 3 |
+| last180d | 2026-06-28 | 0 | 1 | 10 | 1 | 2 | 3 |
+| 360d | 2025-12-30 | 0 | 1 | 16 | 1 | 10 | 4 |
+| last720d | 2025-01-04 | 1 | 1 | 23 | 1 | 19 | 7 |
 
 ## Release 资产
 
@@ -96,4 +86,4 @@ vegeta 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:47:17Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T06:54:33Z._
