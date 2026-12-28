@@ -38,22 +38,22 @@ Total: **21,438** lines of code across **52** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 25,275 · **Forks**: 1,432 · **Open issues**: 449 · **Contributors**: 70
+- **Stars**: 25,274 · **Forks**: 1,433 · **Open issues**: 449 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 149 · **Open PRs**: 37 · **Closed issues**: 354 · **Open issues**: 95 · **Commits**: 744
+- **Releases**: 71 · **Merged PRs**: 149 · **Open PRs**: 38 · **Closed issues**: 354 · **Open issues**: 95 · **Commits**: 744
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 6 | 0 | 1 | 0 |
-| last60d | 2026-10-28 | 0 | 1 | 7 | 1 | 1 | 3 |
-| 90d | 2026-09-28 | 0 | 1 | 8 | 1 | 2 | 3 |
-| last180d | 2026-06-30 | 0 | 1 | 11 | 1 | 2 | 3 |
-| 360d | 2026-01-01 | 0 | 1 | 17 | 1 | 10 | 4 |
-| last720d | 2025-01-06 | 1 | 1 | 24 | 1 | 19 | 7 |
+| 30d | 2026-11-28 | 0 | 0 | 7 | 0 | 1 | 0 |
+| last60d | 2026-10-29 | 0 | 1 | 8 | 1 | 1 | 3 |
+| 90d | 2026-09-29 | 0 | 1 | 9 | 1 | 2 | 3 |
+| last180d | 2026-07-01 | 0 | 1 | 12 | 1 | 2 | 3 |
+| 360d | 2026-01-02 | 0 | 1 | 18 | 1 | 10 | 4 |
+| last720d | 2025-01-07 | 1 | 1 | 25 | 1 | 19 | 7 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for vegeta lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:25:35Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:39:11Z._
