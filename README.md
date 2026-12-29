@@ -24,6 +24,16 @@ Total: **21,438** lines of code across **52** files in the top 5 languages.
 | JavaScript | 39 | 5 | 9 | 2 |
 | Python | 39 | 9 | 18 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.9 / 10**
+
+Lowest-scoring checks:
+
+- **Maintained** (2/10) — 3 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 2
+- **Code-Review** (0/10) — Found 0/19 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/tsenart/vegeta>
@@ -48,12 +58,12 @@ Total: **21,438** lines of code across **52** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 7 | 0 | 1 | 0 |
-| last60d | 2026-10-29 | 0 | 1 | 8 | 1 | 1 | 3 |
-| 90d | 2026-09-29 | 0 | 1 | 9 | 1 | 2 | 3 |
-| last180d | 2026-07-01 | 0 | 1 | 12 | 1 | 2 | 3 |
-| 360d | 2026-01-02 | 0 | 1 | 18 | 1 | 10 | 4 |
-| last720d | 2025-01-07 | 1 | 1 | 25 | 1 | 19 | 7 |
+| 30d | 2026-11-29 | 0 | 0 | 7 | 0 | 1 | 0 |
+| last60d | 2026-10-30 | 0 | 1 | 8 | 1 | 1 | 3 |
+| 90d | 2026-09-30 | 0 | 1 | 9 | 1 | 2 | 3 |
+| last180d | 2026-07-02 | 0 | 1 | 12 | 1 | 2 | 3 |
+| 360d | 2026-01-03 | 0 | 1 | 18 | 1 | 10 | 4 |
+| last720d | 2025-01-08 | 1 | 1 | 25 | 1 | 19 | 7 |
 
 ## Release assets
 
@@ -86,4 +96,4 @@ Install metadata for vegeta lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:39:11Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:48:31Z._
